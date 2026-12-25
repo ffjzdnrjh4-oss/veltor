@@ -11,100 +11,82 @@ A project-specific Claude Code skills library for VELTOR, a decision-support pla
 
 ## Skills in this repository
 
-### Frontend and experience
-- `frontend-design`
-- `ui-ux-pro-max`
-- `web-design-guidelines`
-- `react-best-practices`
-- `react-patterns`
-- `composition-patterns`
-- `accessibility`
-- `responsive-design`
-- `fintech-ui-ux`
+### Existing foundation — 70 Skills
+The repository retains the original 70 skills covering frontend, backend, security, privacy, testing, AI/ML, financial intelligence, responsible research, Islamic finance, and VELTOR-specific engineering. See the existing skill folders under `.claude/skills/`.
 
-### Backend and architecture
-- `backend-development`
-- `api-design`
-- `database-design`
-- `prisma`
-- `architecture-review`
-- `typescript-expert`
-- `error-handling`
-- `fintech-architecture`
-- `fintech-product-strategy`
+### Expanded VELTOR agent capabilities — 46 additional Skills
+**Orchestration and workflow**
+- `agent-orchestration-engineering`
+- `agent-state-machines`
+- `tool-integration-engineering`
+- `human-review-workflows`
+- `workflow-orchestration`
+- `event-driven-architecture`
 
-### Security and privacy
-- `security-review`
-- `secure-coding`
-- `api-security`
-- `authentication-security`
-- `privacy-by-design`
-- `dependency-audit`
-- `owasp-security`
-- `financial-data-security`
+**Documents, identity and financial analysis**
+- `bank-statement-intelligence`
+- `document-forensics`
+- `income-verification-engineering`
+- `financial-data-reconciliation`
+- `financial-anomaly-detection`
+- `identity-verification-engineering`
+- `identity-data-reconciliation`
+- `entity-matching-evaluation`
+- `affordability-analysis`
+- `business-verification-engineering`
+- `corporate-registry-research`
+- `business-income-analysis`
+- `duplicate-application-detection`
 
-### Testing and quality
-- `webapp-testing`
-- `playwright`
-- `code-review`
-- `debugging`
-- `performance-testing`
-- `test-automation`
+**Research, screening and source governance**
+- `official-registry-research`
+- `authorized-source-integration`
+- `source-reliability-scoring`
+- `source-freshness-monitoring`
+- `sanctions-pep-screening`
+- `adverse-media-screening`
+- `watchlist-screening`
+- `screening-match-resolution`
 
-### AI and data — future phase
-- `python-engineering`
-- `machine-learning`
-- `data-science`
-- `llm-engineering`
-- `rag-engineering`
-- `ai-agents`
-- `prompt-engineering`
-- `document-ai`
-- `ocr`
-- `ai-evaluation`
-- `mlops`
-- `fraud-detection`
+**Risk, model governance and explainability**
+- `financial-risk-policy-engine`
+- `model-calibration-validation`
+- `fraud-pattern-analysis`
+- `financial-risk-scoring`
+- `decision-explainability`
+- `evidence-based-reporting`
+- `agent-evaluation-benchmarking`
+- `ai-fairness-auditing`
 
-### Financial intelligence and domain knowledge
-- `financial-intelligence`
-- `customer-due-diligence`
-- `responsible-osint`
-- `fraud-risk-analysis`
-- `creditworthiness-analysis`
-- `entity-resolution`
-- `document-intelligence`
-- `islamic-finance-compliance`
+**Islamic finance and jurisdictional review**
+- `shariah-product-structure-analysis`
+- `islamic-finance-contract-review`
+- `jurisdictional-compliance-mapping`
 
-### New VELTOR engineering and research skills
-- `senior-software-engineering`
-- `codebase-understanding`
-- `production-debugging`
-- `test-driven-development`
-- `database-performance-engineering`
-- `distributed-systems`
-- `deep-web-research`
-- `browser-automation`
-- `source-verification`
-- `digital-footprint-analysis`
-- `entity-resolution-advanced`
-- `investigative-research-orchestration`
-- `data-provenance`
-- `financial-behavior-analysis`
-- `identity-risk-assessment`
-- `fraud-investigation`
-- `risk-explainability`
-- `privacy-compliance-engineering`
+**Security, audit and production engineering**
+- `financial-audit-trail-engineering`
+- `multi-tenant-security`
+- `production-observability`
+- `resilient-api-integration`
+- `production-readiness-review`
 
-**Total: 70 Skills** (52 existing + 18 added).
+**Reviewer interface and evidence visualization**
+- `financial-investigation-dashboard`
+- `evidence-visualization`
+- `risk-workflow-ux`
+
+**Total: 116 Skills** (70 existing + 46 added).
+
+## Safety and implementation boundary
+Skills are instruction documents for Claude Code. They do not themselves create runtime agents, connect APIs, grant legal access to registries, install OCR/models, or validate regulatory compliance. Each capability must be implemented and tested in the application. Keep external integrations mocked/disabled until separately approved. All new skills require synthetic fixtures, provenance, uncertainty handling, tenant isolation where applicable, and human review for consequential findings.
 
 ## Quality and provenance
+The new skills are original VELTOR-specific instructions, not unreviewed third-party bundles. Engineering methods are informed by established public projects:
+- [obra/superpowers](https://github.com/obra/superpowers) — software-development workflow, TDD, systematic debugging and agent collaboration.
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — React/Next.js performance, composition patterns and interface review.
+- [anthropics/skills](https://github.com/anthropics/skills) — official Agent Skills examples and testing patterns.
 
-The new skills are VELTOR-specific instructions, not unreviewed third-party skill bundles. Their engineering methods were checked against established public projects:
-- [obra/superpowers](https://github.com/obra/superpowers) — software-development workflow, test-driven development, systematic debugging, planning, and agent collaboration.
-- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — React/Next.js performance, composition patterns, and web-interface review.
-- [anthropics/skills](https://github.com/anthropics/skills) — official Agent Skills examples and web-application testing patterns.
-
-Repository popularity is a screening signal, not proof that every skill is correct or suitable. The custom VELTOR skills are not themselves repositories with independent star counts. See [SKILL_SOURCES.md](SKILL_SOURCES.md) for the review basis and boundaries.
+Popularity is not proof of quality or safety. See [SKILL_SOURCES.md](SKILL_SOURCES.md) for review boundaries.
 
 ## Install
 See [INSTALL.md](INSTALL.md). Claude Code skills are stored in `.claude/skills/<skill-name>/SKILL.md`.

@@ -2,33 +2,36 @@
 
 Review date: 2026-12-26.
 
-This file records the upstream projects used as quality references when authoring the 18 VELTOR-specific skills. The new `.claude/skills/*/SKILL.md` files are original, project-tailored instructions; they are not presented as direct imports or as independently popular GitHub repositories.
+The VELTOR-specific skill files are original project-tailored instructions, not direct copies of third-party skill bundles. The additional 46 skills were authored for the VELTOR use case with explicit boundaries around lawful data use, privacy, evidence provenance, uncertainty, tenant isolation and human oversight.
 
-## Public upstream projects reviewed
+## Public upstream projects used as quality references
 
-| Project | Observed GitHub popularity at review | Why it was considered |
-|---|---:|---|
-| [obra/superpowers](https://github.com/obra/superpowers) | approximately 343k stars | Established agentic software-development methodology; includes TDD, systematic debugging, planning, subagent workflows, and verification. MIT-licensed. |
-| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | approximately 36k stars | Official Vercel agent-skill collection, including React/Next.js performance, composition patterns, and interface guidelines. MIT-licensed. |
-| [anthropics/skills](https://github.com/anthropics/skills) | approximately 210k stars | Official Anthropic Agent Skills examples and reference implementations. The repository notes that many skills are Apache-2.0; check each subfolder's license before copying any upstream asset. |
+- [obra/superpowers](https://github.com/obra/superpowers): development workflow, TDD, systematic debugging, planning and agent collaboration.
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills): React/Next.js performance, composition patterns and interface quality.
+- [anthropics/skills](https://github.com/anthropics/skills): official Agent Skills examples and testing patterns.
 
-Star counts are approximate snapshots from the review date and can change. Stars measure adoption/popularity, not correctness, security, or suitability. No claim is made that every individual skill in these repositories has a positive independent review record.
+Repository popularity is an adoption signal, not proof of correctness, security or suitability. Before copying executable code or dependencies from upstream projects, review the exact license, source, dependencies, permissions and maintenance status.
 
-## How the upstream work informed VELTOR skills
+## VELTOR-specific review principles
 
-- `test-driven-development` and `production-debugging`: methodology adapted from Superpowers' test-first and root-cause-first workflows.
-- `senior-software-engineering`, `codebase-understanding`, `database-performance-engineering`, and `distributed-systems`: authored for VELTOR using conventional production engineering practices; not claimed to be upstream Superpowers skills.
-- Research and financial-risk skills: original VELTOR-specific instructions. They emphasize source verification, provenance, conservative identity matching, privacy, and human review. They are not represented as third-party GitHub skills with star counts.
+- Use synthetic/demo data by default; no production integration without explicit product, legal, privacy and security approval.
+- AI is decision support for trained staff, not an autonomous financing approver/rejecter or fraud adjudicator.
+- Separate verified facts, applicant claims, hypotheses and unknowns. Preserve source, timestamp, method, uncertainty and limitations.
+- Never use religion, ethnicity, health, political beliefs, sexual orientation or other protected/sensitive traits, or proxies, to assess applicants.
+- Do not bypass authentication, authorization, paywalls, CAPTCHAs, rate limits, robots rules or provider terms.
+- No scraping of private accounts, leaked datasets or restricted records.
+- Screening matches and anomaly signals require conservative disambiguation and human review.
+- Islamic-finance interpretation depends on product, contract, institution, jurisdiction and Shariah supervisory board. Skills do not issue fatwas or certify compliance.
+- Skills are instruction documents only. They do not create working runtime agents, data integrations, OCR infrastructure, models or legal permissions.
 
 ## Deliberate exclusions
 
 - No stealth-browser or anti-bot-evasion instructions.
-- No bypassing authentication, paywalls, CAPTCHAs, rate limits, or access controls.
-- No scraping of private accounts, leaked datasets, or restricted records.
-- No automatic financing approval/rejection.
-- No use of religion, ethnicity, health, political beliefs, or other sensitive traits as risk features or proxies.
-- No third-party skill was included solely because it had a high star count.
+- No access-control circumvention or unauthorized data acquisition.
+- No automatic financing approval/rejection or automatic fraud accusations.
+- No use of protected traits or sensitive proxies as risk features.
+- No inclusion of a third-party skill solely because it is popular.
 
 ## Review limitations
 
-A GitHub star count is not a security audit. Before adopting any upstream code, scripts, dependencies, or executable tooling, separately review its exact source, license, dependencies, permissions, and maintenance status. These VELTOR skill files are instruction documents; they do not install browser infrastructure, search APIs, databases, OCR engines, models, or external integrations.
+These files are engineering guidance, not a security audit, legal opinion, model validation report or regulatory certification. Production use requires jurisdiction-specific legal/privacy review, threat modelling, independent testing, model governance and operational approval.
