@@ -75,6 +75,37 @@ A project-specific Claude Code skills library for VELTOR, a decision-support pla
 - `document-intelligence`
 - `islamic-finance-compliance`
 
+### New VELTOR engineering and research skills
+- `senior-software-engineering`
+- `codebase-understanding`
+- `production-debugging`
+- `test-driven-development`
+- `database-performance-engineering`
+- `distributed-systems`
+- `deep-web-research`
+- `browser-automation`
+- `source-verification`
+- `digital-footprint-analysis`
+- `entity-resolution-advanced`
+- `investigative-research-orchestration`
+- `data-provenance`
+- `financial-behavior-analysis`
+- `identity-risk-assessment`
+- `fraud-investigation`
+- `risk-explainability`
+- `privacy-compliance-engineering`
+
+**Total: 70 Skills** (52 existing + 18 added).
+
+## Quality and provenance
+
+The new skills are VELTOR-specific instructions, not unreviewed third-party skill bundles. Their engineering methods were checked against established public projects:
+- [obra/superpowers](https://github.com/obra/superpowers) — software-development workflow, test-driven development, systematic debugging, planning, and agent collaboration.
+- [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) — React/Next.js performance, composition patterns, and web-interface review.
+- [anthropics/skills](https://github.com/anthropics/skills) — official Agent Skills examples and web-application testing patterns.
+
+Repository popularity is a screening signal, not proof that every skill is correct or suitable. The custom VELTOR skills are not themselves repositories with independent star counts. See [SKILL_SOURCES.md](SKILL_SOURCES.md) for the review basis and boundaries.
+
 ## Install
 See [INSTALL.md](INSTALL.md). Claude Code skills are stored in `.claude/skills/<skill-name>/SKILL.md`.
 
